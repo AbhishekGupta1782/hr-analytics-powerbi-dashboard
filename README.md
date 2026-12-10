@@ -99,15 +99,14 @@ This page reviews recruitment and workforce diversity, including:
 hr-analytics-power-bi-dashboard/
 │
 ├── README.md
-├── PowerBI/
-│   └── HR_Analytics_Dashboard.pbix
-├── Dataset/
-│   └── HR_Dataset.xlsx
-└── Screenshots/
-    ├── 01_Workforce_Overview_Retention.png
-    ├── 02_Performance_Compensation.png
-    ├── 03_Employee_Engagement_Wellness.png
-    └── 04_Recruitment_Diversity.png
+├── HR_Analytics_Dashboard.pbix
+├── HR_Dataset.xlsx
+├── HR_Analytics_Dashboard_Summary.docx
+│
+├── 01_Workforce_Overview_Retention.png
+├── 02_Performance_Compensation.png
+├── 03_Employee_Engagement_Wellness.png
+└── 04_Recruitment_Diversity.png
 ```
 
 ## Project Objective
