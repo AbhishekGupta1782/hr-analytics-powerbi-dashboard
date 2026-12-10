@@ -10,7 +10,8 @@ The report is designed to help users explore workforce patterns, review employee
 
 ### 1. Workforce Overview & Retention
 
-![Workforce Overview & Retention](Screenshots/01_Workforce_Overview_Retention.png)
+[hr-analytics-powerbi-dashboard](01_Workforce_Overview_Retention.png)
+
 
 This page presents workforce and retention metrics, including:
 - Total employees and active employees
