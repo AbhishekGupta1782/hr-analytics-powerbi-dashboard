@@ -116,7 +116,7 @@ The objective of this project is to present HR data through interactive visualiz
 
 ## Author
 
-**Data Analytics Portfolio Project**
+Abhishek Gupta
 
 ---
 
