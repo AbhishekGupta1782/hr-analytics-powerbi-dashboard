@@ -10,7 +10,7 @@ The report is designed to help users explore workforce patterns, review employee
 
 ### 1. Workforce Overview & Retention
 
-[hr-analytics-powerbi-dashboard](01_Workforce_Overview_Retention.png)
+![Workforce Overview & Retention](./01_Workforce_Overview_Retention.png)
 
 
 This page presents workforce and retention metrics, including:
@@ -23,7 +23,7 @@ This page presents workforce and retention metrics, including:
 
 ### 2. Performance & Compensation
 
-![Performance & Compensation](Screenshots/02_Performance_Compensation.png)
+![Performance & Compensation](./02_Performance_Compensation.png)
 
 This page explores employee compensation and performance, including:
 - Average salary and median salary
@@ -35,7 +35,7 @@ This page explores employee compensation and performance, including:
 
 ### 3. Employee Engagement & Wellness
 
-![Employee Engagement & Wellness](Screenshots/03_Employee_Engagement_Wellness.png)
+![Employee Engagement & Wellness](./03_Employee_Engagement_Wellness.png)
 
 This page focuses on employee experience and wellness, including:
 - Average engagement and employee satisfaction
@@ -48,7 +48,7 @@ This page focuses on employee experience and wellness, including:
 
 ### 4. Recruitment & Diversity
 
-![Recruitment & Diversity](Screenshots/04_Recruitment_Diversity.png)
+![Recruitment & Diversity](./04_Recruitment_Diversity.png)
 
 This page reviews recruitment and workforce diversity, including:
 - Diversity hire percentage
